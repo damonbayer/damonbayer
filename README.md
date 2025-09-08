@@ -8,6 +8,6 @@ Prior to joining the CDC, I obtained a [PhD in statistics at UC Irvine](https://
 My [dissertation]((https://www.proquest.com/docview/2854278776)) focused on inference and forecasting using infectious disease surveillance data.
 Before beginning graduate school in California, I completed my undergraduate and master's education in [mathematics and statistics](https://www.sdstate.edu/mathematics-and-statistics) at [South Dakota State University](https://www.sdstate.edu).
 
-Outside of work, I spend my time playing [board games](https://boardgamegeek.com/user/Farge), watching [movies](https://letterboxd.com/Damon/), and volunteering with [Streets.mn](https://streets.mn).
+Outside of work, I spend my time playing [board games](https://boardgamegeek.com/user/Farge), watching [movies](https://letterboxd.com/Damon/), going to [concerts](https://www.setlist.fm/concerts/damonbayer), and volunteering with [Streets.mn](https://streets.mn).
 
 My portrait was created by a wonderful artist at [The Iconfactory](https://iconfactory.com).
